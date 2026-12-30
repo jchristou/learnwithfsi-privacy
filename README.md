@@ -8,6 +8,8 @@ in-app link.
   - `index.html`, `app-icon.png`
 - **Learn Bulgarian with FSI - Vol 1** — <https://jchristou.github.io/learnwithfsi-privacy/bulgarian/>
   - `bulgarian/index.html`, `bulgarian/app-icon.png`
+- **Learn Polish with FSI - Vol 1** — <https://jchristou.github.io/learnwithfsi-privacy/polish/>
+  - `polish/index.html`, `polish/app-icon.png`
 
 The policies describe each app's local-only storage, the optional Google AdMob
 banner used by some builds, and the general-audience/children position.
